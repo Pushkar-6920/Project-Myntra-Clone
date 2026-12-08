@@ -7,7 +7,7 @@ pipeline {
         nodejs 'node16'
     }
     environment {
-        SCANNER_HOME          = tool 'sonar-scanner'
+        SCANNER_HOME          = tool 'sonar-token'
         DOCKER_IMAGE          = 'myntraa'
         DOCKER_REGISTRY       = 'pushkar6920'
         DOCKER_CREDENTIALS_ID = 'docker-cred'

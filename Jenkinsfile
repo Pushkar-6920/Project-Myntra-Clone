@@ -8,7 +8,7 @@ pipeline {
     }
     environment {
         SCANNER_HOME          = tool 'sonar-token'
-        DOCKER_IMAGE          = 'myntraa'
+        DOCKER_IMAGE          = 'myntraaa'
         DOCKER_REGISTRY       = 'pushkar6920'
         DOCKER_CREDENTIALS_ID = 'docker-cred'
         MANIFEST_FILE         = 'k8s/deployment.yml'

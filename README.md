@@ -208,7 +208,7 @@ pipeline {
     }
 
     environment {
-        SCANNER_HOME          = tool 'sonar-token'
+        SCANNER_HOME          = tool 'sonar-scanner'
         DOCKER_IMAGE          = 'myntraaa'
         DOCKER_REGISTRY       = 'pushkar6920'
         DOCKER_CREDENTIALS_ID = 'docker-cred'
